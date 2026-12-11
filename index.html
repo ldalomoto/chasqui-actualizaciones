@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><meta name="robots" content="noindex"><title>Instalar Chasqui</title><link rel="icon" href="icon.svg">
-<style>body{font:16px/1.6 system-ui,Arial,sans-serif;max-width:480px;margin:60px auto;padding:0 20px;text-align:center;color:#1b1f23}a.b{display:inline-block;background:#0b5cab;color:#fff;text-decoration:none;border-radius:8px;padding:12px 28px;font-weight:700}</style></head>
+<style>body{font:16px/1.6 system-ui,Arial,sans-serif;max-width:480px;margin:60px auto;padding:0 20px;text-align:center;color:#1b1f23}ol{text-align:left;background:#eef5fc;border-radius:10px;padding:14px 14px 14px 36px}a.b{display:inline-block;background:#0b5cab;color:#fff;text-decoration:none;border-radius:8px;padding:12px 28px;font-weight:700}</style></head>
 <body><img src="icon.svg" width="96" alt=""><h1>Chasqui</h1><p>Asistente para reasignar documentos en Quipux.</p>
 <p id="p">Abre esta página con Firefox.</p>
 <script>
@@ -11,4 +11,10 @@ fetch("updates.json", { cache: "no-store" }).then((r) => r.json()).then((d) => {
   p.replaceChildren(a);
 });
 </script>
-<p><small>Instálala con Firefox. Después se actualiza sola.</small></p></body></html>
+<ol>
+<li>Pulsa el botón azul <b>Instalar Chasqui</b>.</li>
+<li>Firefox preguntará: pulsa <b>Seguir con la instalación</b>.</li>
+<li>Luego pulsa <b>Añadir</b>.</li>
+<li>Vuelve a Quipux y <b>recarga la página</b>.</li>
+</ol>
+<p><small>Usa Firefox. Al actualizar no se pierden tus datos ni tu configuración.</small></p></body></html>
