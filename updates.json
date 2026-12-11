@@ -6,6 +6,11 @@
      "version": "0.16.0",
      "update_link": "https://ldalomoto.github.io/chasqui-actualizaciones/chasqui-0.16.0.xpi",
      "update_hash": "sha256:fa71defd7dd109323a5e0f4d31605527d819bb8cfef0b0bdceae6f74c3ea33c1"
+    },
+    {
+     "version": "0.16.1",
+     "update_link": "https://ldalomoto.github.io/chasqui-actualizaciones/chasqui-0.16.1.xpi",
+     "update_hash": "sha256:52411195e5846669c70ac13cd0a7e27835a7776318954f9abde200cfe5cce639"
     }
    ]
   }
