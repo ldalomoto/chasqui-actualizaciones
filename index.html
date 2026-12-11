@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><meta name="robots" content="noindex"><title>Instalar Chasqui</title><link rel="icon" href="icon.svg">
+<style>body{font:16px/1.6 system-ui,Arial,sans-serif;max-width:480px;margin:60px auto;padding:0 20px;text-align:center;color:#1b1f23}a.b{display:inline-block;background:#0b5cab;color:#fff;text-decoration:none;border-radius:8px;padding:12px 28px;font-weight:700}</style></head>
+<body><img src="icon.svg" width="96" alt=""><h1>Chasqui</h1><p>Asistente para reasignar documentos en Quipux.</p>
+<p id="p">Abre esta página con Firefox.</p>
+<script>
+fetch("updates.json", { cache: "no-store" }).then((r) => r.json()).then((d) => {
+  const u = Object.values(d.addons)[0].updates, p = document.getElementById("p");
+  if (!u.length) { p.textContent = "Todavía no hay una versión publicada."; return; }
+  const a = document.createElement("a"); a.className = "b"; a.href = "chasqui.xpi"; a.textContent = "Instalar Chasqui " + u[u.length - 1].version;
+  p.replaceChildren(a);
+});
+</script>
+<p><small>Instálala con Firefox. Después se actualiza sola.</small></p></body></html>
